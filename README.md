@@ -14,7 +14,7 @@ A digital hardware design project implemented using Verilog HDL. The system moni
 - 19-bit PISO serial transmission.
 
 ## Architecture
-Input Channels → Multiplexer → Comparator and Subtractor → Fault Status and Event Records → Priority Encoder → Event Selector → PISO → Serial Output.
+Input Channels → Multiplexer → Comparator and Subtractor → Fault Status and Event Records → Priority Encoder → Event Selector → PIPO → PISO → Serial Output.
 
 ## Tools Used
 - Verilog HDL
