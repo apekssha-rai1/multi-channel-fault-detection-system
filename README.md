@@ -21,8 +21,11 @@ Input Channels → Multiplexer → Comparator and Subtractor → Fault Status an
 - Xilinx Vivado
 - RTL Simulation
 
-## Verification
+## Verification 
 A top-level Verilog testbench was developed to test normal readings, multiple channel faults, event prioritisation, event transmission and event clearing.
+
+## Output Waveform 
+<img width="1007" height="330" alt="image" src="https://github.com/user-attachments/assets/a887b865-b91b-4719-b3cf-0ccffeac2a6b" />
 
 ## Project Structure
 - `rtl/` – Verilog design modules.
